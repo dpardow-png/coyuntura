@@ -69,10 +69,6 @@ tr.skip td{color:var(--text-subtle);font-style:italic}
   <div class="brand"><a href="https://dpardow-png.github.io">@pardow-png</a> <span>· Seguimiento de coyuntura</span></div>
   <div class="topbar-right" id="upd"></div>
 </div>
-<div style="padding:18px 0 16px;border-bottom:1.5px solid var(--text);margin-bottom:26px">
-  <p style="font-family:'Spectral',serif;font-style:italic;font-size:16.5px;line-height:1.55;margin:0 0 10px">Esta quincena escribo en El País la columna <em>«Claves para entender la elección de medio término en EE.UU.»</em>. La victoria demócrata es una de las más contundentes de la historia. Propongo dos claves para leerla. La primera es un bipartidismo que se resiste a fragmentarse porque los partidos cambian por dentro: Trump movió a los republicanos hacia la ultraderecha, como antes los derechos civiles transformaron a los demócratas. La segunda es la diversidad geográfica del país, que los demócratas aprovecharon con apertura: un pastor metodista que hasta hace poco era republicano en Kansas, un progresista desafiante en Michigan y otro que invoca el amor al prójimo en Texas, todos centrados en el costo de la vida. Los votantes que pegaron su adhesivo de «Yo voté» en los memoriales de personas muertas a manos de agentes de inmigración muestran la fuerza que tiene el paso del antagonismo a la acción política. El desafío ahora es que esa diversidad no se transforme en un obstáculo para construir cambio.</p>
-  <a href="https://elpais.com/chile/2026-11-05/claves-para-entender-la-eleccion-de-medio-termino-en-ee-uu.html" style="font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(15,84,153,.3)">Leer la columna en El País &rarr;</a>
-</div>
 <div class="kicker">Chile</div>
 <h1>Aprobación presidencial y agenda de la semana</h1>
 <div class="hero">
@@ -140,13 +136,13 @@ tr.skip td{color:var(--text-subtle);font-style:italic}
 <!-- ══════ DATOS · lo único que cambia cada domingo ══════ -->
 <script>
 window.DATA = {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "ventana_dias": 45,
   "prev_report": {
-    "date": "2026-11-15",
-    "net": -42.46612345679012
+    "date": "2026-11-22",
+    "net": -40.4366016300321
   },
-  "sint_override": "La evaluación presidencial neta promedia −40, dos puntos porcentuales más que la semana anterior, algo por sobre la variación semanal típica (±1,8 pp). La mejora recupera cerca de dos tercios de la caída de la semana del paro y viene casi entera de Criteria, donde la aprobación sube cinco puntos a 23%; en CADEM sube apenas un punto, a 28%.",
+  "sint_override": "La evaluación presidencial neta promedia −44, tres puntos y medio menos que la semana anterior y el nivel más bajo de la serie. La caída la explica DataInfluye, con periodicidad mensual, que disminuye a −50 desde los −33 que registraba en octubre. Entre las encuestas semanales, Criteria sube siete puntos, pero desde el piso de la semana del paro, mientras CADEM se mantiene. Como consecuencia, ambas se estabilizan en torno a −40, todavía por debajo de los niveles de mediados de octubre.",
   "pollsters": {
     "CADEM": {
       "color": "#0F5499"
@@ -905,9 +901,50 @@ window.DATA = {
       "date": "2026-11-22",
       "net": -45,
       "n": 802
+    },
+    {
+      "pollster": "DataInfluye",
+      "date": "2026-11-23",
+      "net": -50,
+      "n": 1183
+    },
+    {
+      "pollster": "Activa",
+      "date": "2026-11-26",
+      "net": -45.1,
+      "n": 1038
+    },
+    {
+      "pollster": "CADEM",
+      "date": "2026-11-27",
+      "net": -40,
+      "n": 1000
+    },
+    {
+      "pollster": "Criteria",
+      "date": "2026-11-29",
+      "net": -38,
+      "n": 802
     }
   ],
   "news": [
+    {
+      "week": "2026-11-27",
+      "items": [
+        {
+          "text": "Desempleo llega al 10%",
+          "pct": 27,
+          "cat": "Eco",
+          "sign": -1
+        },
+        {
+          "text": "Fallece Delfina Guzmán",
+          "pct": 17,
+          "cat": "Pol",
+          "sign": 0
+        }
+      ]
+    },
     {
       "week": "2026-11-20",
       "items": [
@@ -1743,13 +1780,19 @@ window.DATA = {
       "eco": 46.7,
       "seg": 33.9,
       "pol": 19.4
+    },
+    {
+      "wave": "Nov 26",
+      "eco": 51.5,
+      "seg": 30.7,
+      "pol": 17.8
     }
   ],
   "agenda_event": {
     "wave": "Mar 26-1",
     "label": "Inicio del gobierno"
   },
-  "caracterizacion": "La evaluación presidencial neta promedia −40, dos puntos porcentuales más que la semana anterior, algo por sobre la variación semanal típica (±1,8 pp). La mejora recupera cerca de dos tercios de la caída de la semana del paro y viene casi entera de Criteria, donde la aprobación sube cinco puntos a 23%; en CADEM sube apenas un punto, a 28%. La brecha entre ambas encuestadoras vuelve a cerrarse: la diferencia en aprobación neta baja de 12 a 4 puntos (−45 en Criteria frente a −41 en CADEM), dentro del rango de las semanas previas, que osciló entre −6 y +3.</p><p>Después de una semana con una sola noticia, la agenda se dispersa: ninguna supera el 30% de las menciones. Para CADEM, la más importante fue la gira del Presidente por Asia y su participación en APEC (25%). Es la primera vez desde la cadena nacional de agosto que una noticia impulsada por el gobierno encabeza la agenda, aunque con poco margen: la acusación constitucional contra el ministro Rabat la sigue de cerca (23%), y luego viene la discusión de la Ley de Presupuesto 2027 (15%). La gira tuvo alta visibilidad (93% supo de ella), pero la opinión sobre ella se divide casi en mitades (46% y 45%), y un 50% ve como una decisión contradictoria el homenaje a Ho Chi Minh, frente a un 40% que lo considera correcto. Rabat pasa a ser el ministro peor evaluado en ambas encuestas: en CADEM un 24% lo aprueba y un 70% lo desaprueba, y en Criteria llega a un 73% de desaprobación, con el mayor aumento de conocimiento del gabinete (+34 puntos). En las dos le sigue el ministro de Hacienda, Jorge Quiroz. El cierre del paro tampoco convence: en Criteria, un 59% está en desacuerdo con las medidas acordadas con los camioneros y un 41% califica de débil la actuación del gobierno en la negociación.</p><p>En economía personal, CADEM se mantiene en su mínimo: un 35% califica bien su situación económica y la de su familia, y un 61% la califica mal (−1). Aun así, el índice de economía personal baja a 64 (−1,1 pts), porque el promedio de cuatro semanas con que entra CADEM deja fuera la medición de fines de octubre, que era más alta. En Criteria, el alza del costo de la vida sigue encabezando las prioridades ciudadanas (52%), seguida por la falta de empleo (43%) y la delincuencia (42%).",
+  "caracterizacion": "La evaluación presidencial neta promedia −44, tres puntos y medio menos que la semana anterior y el nivel más bajo de la serie. La caída la explica DataInfluye, con periodicidad mensual, que disminuye a −50 desde los −33 que registraba en octubre. Entre las encuestas semanales, Criteria sube siete puntos, pero desde el piso de la semana del paro, mientras CADEM se mantiene. Como consecuencia, ambas se estabilizan en torno a −40, todavía por debajo de los niveles de mediados de octubre. Activa, que también tiene entregas mensuales, se mantiene en −45 de aprobación neta.</p><p>El gobierno vuelve a perder el control de la agenda. Para CADEM, la noticia más importante de la semana fue que el desempleo llegó al 10%, seguida por la muerte de Delfina Guzmán. La aprobación de la Sala Cuna Universal no logra atraer suficiente atención para marcar agenda frente a una noticia de flanco económico. En Activa, la delincuencia supera por poco al desempleo como principal problema del país (41% contra 40%), pero la agenda en su conjunto se vuelve más económica: la economía sube a 52% de las menciones agrupadas, su máximo de la serie, y la seguridad baja a 31%, su mínimo. Bajan las menciones de narcotráfico, inmigración y seguridad pública mientras suben inflación y economía.</p><p>La evaluación de la situación económica personal se mantiene en niveles similares esta semana. En contraste, la victimización empeora a su nivel más alto desde octubre de 2025: un 34% de los hogares declara haber sido víctima de un robo o asalto en los últimos tres meses.</p><p>El pesimismo se instala. En CADEM, un 45% cree que 2027 será peor que este año para Chile y solo un 29% espera que sea mejor. Para la propia familia, un 34% espera un año peor y un 24% uno mejor, la proporción más baja de las tres últimas mediciones de fin de año (48% en 2024 y 32% en 2025). Un 64% se declara pesimista sobre el futuro del país y un 66% cree que va por mal camino. Las demás encuestas apuntan en la misma dirección: en Activa, un 60% cree que Chile avanza en la dirección incorrecta, y en Criteria la decepción (39%) es la emoción predominante hacia el Presidente, por sobre la esperanza (31%).",
   "domestica": [
     {
       "wave": "Ene 23",
@@ -2135,6 +2178,13 @@ window.DATA = {
       "mala": 45.4,
       "neto": -32.5,
       "ratio": 3.52
+    },
+    {
+      "wave": "Nov 26",
+      "buena": 14.8,
+      "mala": 44.7,
+      "neto": -29.9,
+      "ratio": 3.02
     }
   ],
   "victimizacion": [
@@ -2402,6 +2452,11 @@ window.DATA = {
       "wave": "Oct 26",
       "si": 30.0,
       "ratio": 2.33
+    },
+    {
+      "wave": "Nov 26",
+      "si": 34.0,
+      "ratio": 1.94
     }
   ],
   "eco": {
@@ -2804,6 +2859,10 @@ window.DATA = {
         [
           "2026-11-19",
           35.0
+        ],
+        [
+          "2026-11-26",
+          37.5
         ]
       ],
       "Activa": [
@@ -2918,6 +2977,10 @@ window.DATA = {
         [
           "2026-10-29",
           12.9
+        ],
+        [
+          "2026-11-26",
+          14.8
         ]
       ],
       "DataInfluye": [
@@ -2976,15 +3039,19 @@ window.DATA = {
         [
           "2026-10-19",
           12
+        ],
+        [
+          "2026-11-23",
+          12
         ]
       ]
     }
   },
   "cadem_ancla": {
-    "semana": "2026-11-20",
-    "buena": 35,
-    "mala": 61,
-    "neto": -26
+    "semana": "2026-11-27",
+    "buena": 38,
+    "mala": 57,
+    "neto": -19
   },
   "agenda_tags": {
     "eco": [
