@@ -140,13 +140,13 @@ tr.skip td{color:var(--text-subtle);font-style:italic}
 <!-- ══════ DATOS · lo único que cambia cada domingo ══════ -->
 <script>
 window.DATA = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "ventana_dias": 45,
   "prev_report": {
     "date": "2026-12-22",
     "net": -52.93665016931492
   },
-  "sint_override": "Al gobierno se le juntan dos crisis de naturaleza distinta. La primera es estructural: la economía no mejora y el desempleo vuelve a ser el principal problema del país (47% en Activa, frente a 20% en marzo). La segunda es coyuntural: la contaminación del río Mapocho, donde un 67% evalúa mal la respuesta del gobierno. Ambas lo perjudican al mismo tiempo, y la evaluación presidencial neta cae casi cinco puntos hasta −58, un nuevo mínimo de la serie. Criteria baja a −60 (15% de aprobación y 75% de desaprobación) y Activa a −57 (17% contra 74%), ambas en su peor registro del gobierno.",
+  "sint_override": "Al gobierno se le juntan dos crisis de naturaleza distinta. La primera es estructural: la economía no mejora y el desempleo vuelve a ser el principal problema del país (47% en Activa, frente a 20% en marzo). La segunda es coyuntural: la contaminación del río Mapocho, la noticia con más menciones de toda la serie (84% en CADEM). Las tres encuestas coinciden en la mala evaluación de su manejo (77% desaprueba en CADEM, 73% en Criteria y 67% en Activa). Ambas crisis perjudican al gobierno al mismo tiempo, y la evaluación presidencial neta cae cuatro puntos y medio hasta −57, un nuevo mínimo de la serie. Criteria baja a −60 (15% de aprobación y 75% de desaprobación) y Activa a −57 (17% contra 74%), ambas en su peor registro del gobierno. CADEM es la única que no baja: se mantiene en −53 (21% contra 74%), un punto sobre la semana anterior.",
   "pollsters": {
     "CADEM": {
       "color": "#0F5499"
@@ -983,9 +983,32 @@ window.DATA = {
       "date": "2026-12-24",
       "net": -60,
       "n": 802
+    },
+    {
+      "pollster": "CADEM",
+      "date": "2026-12-24",
+      "net": -53,
+      "n": 1005
     }
   ],
   "news": [
+    {
+      "week": "2026-12-24",
+      "items": [
+        {
+          "text": "Contaminación del río Mapocho",
+          "pct": 84,
+          "cat": "Pol",
+          "sign": 0
+        },
+        {
+          "text": "Plan de USD 500 millones contra el desempleo",
+          "pct": 5,
+          "cat": "Eco",
+          "sign": 1
+        }
+      ]
+    },
     {
       "week": "2026-12-18",
       "items": [
@@ -1907,7 +1930,7 @@ window.DATA = {
     "wave": "Mar 26-1",
     "label": "Inicio del gobierno"
   },
-  "caracterizacion": "La crisis económica viene de antes y se profundiza. Entre marzo y diciembre, las menciones del desempleo como principal problema pasan en Activa de 20% a 47%, y este mes vuelven a superar a la delincuencia (40%). En el mismo período, la evaluación negativa de la situación económica personal sube de 31% a 52%, su nivel más alto desde mediados de 2020, y la positiva baja de 21% a 13%. Un 68% califica mal la economía del país, un 67% cree que Chile avanza en la dirección incorrecta y un 51% que está en retroceso, los tres en su máximo desde 2019.</p><p>La crisis ambiental, en cambio, irrumpe en un mes: el cuidado del medio ambiente salta de 3% a 21% entre los principales problemas del país. Un 96% supo de la contaminación en Criteria. La empresa Anglo American aparece como la principal responsable en ambas encuestas, pero el costo también llega al gobierno: en Criteria un 70% lo responsabiliza (un 57% al anterior) y en Activa un 55% cree que no ha reaccionado en dar soluciones. La crisis coincide además con un cambio de prioridades: en Criteria un 59% prefiere un Estado que favorezca la protección ambiental por sobre el crecimiento y el empleo (37% en mayo de 2025).</p><p>El cambio de gabinete no logra contener ninguna de las dos. Ambas encuestas hicieron todo su terreno después del 18 de diciembre, y en Criteria un 76% de quienes supieron del cambio tiene poca o nada de confianza en que el gobierno mejorará su gestión. En Activa, la aprobación del gabinete baja cinco puntos hasta 12% y la derecha se divide entre un 45% que aprueba al Presidente y un 46% que lo desaprueba. Quienes se definen como opositores suben a 32% (+6) y los partidarios bajan a 15% (−2), el máximo y el mínimo desde marzo.</p><p>Cerca de dos tercios de la caída del promedio viene de Activa, que no medía desde fines de noviembre. La victimización se mantiene estable: un 34% de los hogares declara haber sufrido un robo o asalto en los últimos tres meses.",
+  "caracterizacion": "La crisis económica viene de antes y se profundiza. Entre marzo y diciembre, las menciones del desempleo como principal problema pasan en Activa de 20% a 47%, y este mes vuelven a superar a la delincuencia (40%). En el mismo período, la evaluación negativa de la situación económica personal sube de 31% a 52%, su nivel más alto desde mediados de 2020, y la positiva baja de 21% a 13%. Un 68% califica mal la economía del país, un 67% cree que Chile avanza en la dirección incorrecta y un 51% que está en retroceso, los tres en su máximo desde 2019.</p><p>La crisis ambiental, en cambio, irrumpe en un mes: el cuidado del medio ambiente salta de 3% a 21% entre los principales problemas del país. Un 96% supo de la contaminación en Criteria. La empresa Anglo American aparece como la principal responsable en las tres encuestas, pero el costo también llega al gobierno: en Criteria un 70% lo responsabiliza (un 57% al anterior), en CADEM un 76% cree que reaccionó tarde y en Activa un 55% cree que no ha reaccionado en dar soluciones. La crisis coincide además con un cambio de prioridades: en Criteria un 59% prefiere un Estado que favorezca la protección ambiental por sobre el crecimiento y el empleo (37% en mayo de 2025).</p><p>El cambio de gabinete no logra contener ninguna de las dos. Las tres encuestas hicieron todo su terreno después del 18 de diciembre, y en Criteria un 76% de quienes supieron del cambio tiene poca o nada de confianza en que el gobierno mejorará su gestión. En Activa, la aprobación del gabinete baja cinco puntos hasta 12% y la derecha se divide entre un 45% que aprueba al Presidente y un 46% que lo desaprueba. Quienes se definen como opositores suben a 32% (+6) y los partidarios bajan a 15% (−2), el máximo y el mínimo desde marzo.</p><p>Cerca de tres cuartos de la caída del promedio viene de Activa, que no medía desde fines de noviembre. La victimización se mantiene estable: un 34% de los hogares declara haber sufrido un robo o asalto en los últimos tres meses.",
   "domestica": [
     {
       "wave": "Ene 23",
@@ -3002,6 +3025,10 @@ window.DATA = {
         [
           "2026-12-17",
           29.8
+        ],
+        [
+          "2026-12-24",
+          34.9
         ]
       ],
       "Activa": [
@@ -3195,10 +3222,10 @@ window.DATA = {
     }
   },
   "cadem_ancla": {
-    "semana": "2026-12-18",
-    "buena": 30,
-    "mala": 66,
-    "neto": -36
+    "semana": "2026-12-24",
+    "buena": 35,
+    "mala": 62,
+    "neto": -27
   },
   "agenda_tags": {
     "eco": [
